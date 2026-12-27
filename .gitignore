@@ -1,0 +1,13 @@
+# Secrets
+config/db.properties
+
+# Build output
+target/
+*.class
+
+# Editors / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

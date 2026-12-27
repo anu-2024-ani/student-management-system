@@ -1,0 +1,5 @@
+# Copy this file to config/db.properties and fill in your own MySQL details.
+# config/db.properties is in .gitignore, so your password is never pushed to GitHub.
+db.url=jdbc:mysql://localhost:3306/student_db
+db.user=root
+db.password=your_mysql_password
